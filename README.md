@@ -2,9 +2,9 @@
 
 A React app to visualize JSON data as an interactive tree using React Flow.
 
-# App URL
+## App URL
 
-
+https://json-tree-visualizee.netlify.app/
 
 ## Features
 
@@ -17,7 +17,7 @@ A React app to visualize JSON data as an interactive tree using React Flow.
 - Zoom, pan, and fit view controls
 - Hover over nodes to see their path and value
 
-## Getting Started
+## Getting Started - Developement Server
 
 1. **Install dependencies:**
    ```bash
